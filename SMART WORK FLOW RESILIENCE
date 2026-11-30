@@ -1,0 +1,9 @@
+Smart Work Flow Resilience
+Panoramica
+Questo progetto implementa un flusso di automazione avanzato per il monitoraggio costante dei resi logistici, garantendo una gestione tempestiva delle anomalie.
+Architettura
+ * Trigger: Attivazione periodica programmata.
+ * Estrazione: Lettura automatizzata dei dati da tabella Excel.
+ * Elaborazione: Generazione di reportistica in formato HTML.
+ * Notifica: Invio automatico dei risultati via email.
+.
